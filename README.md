@@ -17,6 +17,30 @@ This is a repository to showcase skills, share projects and track my progress in
  In this section I will list data analytics projects briefly and give a concise walkthrough. 
  For detailed information about any specific project, please refer to the full project folder link.
 
+### 1) SaaS Product Analytics (End-To-End)
+
+**Goal:** To identify where users struggle during their product journey, understand the factors associated with activation and retention, and evaluate whether product changes improve user engagement and collaboration.
+
+**Code:**
+- [Staging Models](https://github.com/himanshuds2025/flowboard-product-analytics/tree/main/dbt/models/staging)
+- [Intermediate Models](https://github.com/himanshuds2025/flowboard-product-analytics/tree/main/dbt/models/intermediate)
+- [Marts](https://github.com/himanshuds2025/flowboard-product-analytics/tree/main/dbt/models/marts)
+- [Analysis Notebook](https://github.com/himanshuds2025/flowboard-product-analytics/blob/main/analysis/product_analysis.ipynb)
+- [Dataset Generator](https://github.com/himanshuds2025/flowboard-product-analytics/blob/main/dataset_generator/generate_product_analytics_data.py)
+
+**Description:** This project builds an end-to-end product analytics pipeline for a fictional B2B SaaS collaboration platform. Using a synthetic dataset of 50,000 users and over 1.4 million product events, the project uses BigQuery and dbt to transform raw user, session, event, and experiment data into analytical models. These models support the analysis of user activation, engagement, retention, conversion funnels, and A/B experiments, with the findings used to identify product friction points and recommend areas for improvement.
+
+**Skills:** Data Warehousing, dbt Data Modelling, SQL Analytics, Product Analytics, Funnel Analysis, Cohort Analysis, A/B Testing, Statistical Analysis, Data Visualisation
+
+**Technology:** BigQuery, dbt Core, SQL, Python, Pandas, SciPy, Statsmodels, Matplotlib, Seaborn, Jupyter Notebook
+
+**Results:**
+- Overall D7 activation rate was **36.33%**. Referral users had the highest activation rate at **43.70%**, while paid search users had the lowest at **27.92%**.
+- The largest funnel drop-off occurred between project creation and task creation, with approximately **6,569 users** lost at this stage.
+- Weekly Task-Completing Users, the project's North Star metric, declined by **32.2%**, from 2,922 to 1,980 users.
+- The collaboration prompt experiment showed a statistically significant **1.79 percentage-point increase** in invite acceptance (8.65% to 10.44%). The onboarding experiment showed no statistically significant improvement.
+- Consolidated the findings and product recommendations in a [Business Decision Memo](https://github.com/himanshuds2025/flowboard-product-analytics/blob/main/decision_memo.md), supported by documented [Metric Definitions](https://github.com/himanshuds2025/flowboard-product-analytics/blob/main/metric_definitions.md).
+
 ### 2) E-Commerce Churn & Retention Analysis (End-To-End)
 
 **Goal:** To identify customers at risk of churn, understand why they leave, and prioritize retention strategies based on customer value.
