@@ -2,8 +2,6 @@
 
 ## About
 
-## About
-
 I build data-driven analyses that connect business problems to measurable findings and actionable decisions. My work spans customer analytics, product performance, and market trends, with projects covering churn and retention, healthcare workforce analysis, and SaaS product analytics.
 
 I work across the analytics process, from data extraction and transformation to statistical analysis, visualization, and business recommendations. My toolkit includes SQL, Python, PostgreSQL, BigQuery, dbt, Pandas, PowerBI and Tableau.
