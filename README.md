@@ -1,7 +1,13 @@
 # Himanshu Singh - Data Analyst Portfolio
 
 ## About
-Data Analyst focusing on creating meaningful projects based on real world problems and real world data. I am driven to continuously hone my professional skill set, strengthen my technical and analytical abilities and critical thinking. I am excited to bring my technical and analytical skills to the field of data analytics as an entry-level Data Analyst.
+
+## About
+
+I build data-driven analyses that connect business problems to measurable findings and actionable decisions. My work spans customer analytics, product performance, and market trends, with projects covering churn and retention, healthcare workforce analysis, and SaaS product analytics.
+
+I work across the analytics process, from data extraction and transformation to statistical analysis, visualization, and business recommendations. My toolkit includes SQL, Python, PostgreSQL, BigQuery, dbt, Pandas, PowerBI and Tableau.
+
 
 My Resume in [pdf](https://github.com/himanshuds2025/Data-Analyst-Portfolio/blob/main/Resume/Updated%20Resume.pdf).
 
@@ -11,7 +17,7 @@ This is a repository to showcase skills, share projects and track my progress in
  In this section I will list data analytics projects briefly and give a concise walkthrough. 
  For detailed information about any specific project, please refer to the full project folder link.
 
-### 1) E-Commerce Churn & Retention Analysis (End-To-End)
+### 2) E-Commerce Churn & Retention Analysis (End-To-End)
 
 **Goal:** To identify customers at risk of churn, understand why they leave, and prioritize retention strategies based on customer value.
 
@@ -33,7 +39,7 @@ This is a repository to showcase skills, share projects and track my progress in
 - Average Month 1 retention is only 5.22% and falls below 1% from Month 2 onward, signaling a need of swift retention strategies.
 - Business Recommendations in [2‑page insights report](https://github.com/himanshuds2025/Data-Analyst-Project/blob/main/%5BEnd-To-End%5D%20E-Commerce%20Churn%20%26%20Retention%20Analysis/Deliverables/Insights%20Report.pdf) with 4 data‑backed, *actionable recommendations*, proving ability to translate data into business strategy along with an [Executive Dashboard](https://public.tableau.com/app/profile/himanshu.singh3621/viz/E-CommeceChurnRetentionAnalysis/Executive_Churn_Dashboard?publish=yes)
 
-### 2) California Hospital Labor Market & Workforce Risk Analysis (API) 
+### 3) California Hospital Labor Market & Workforce Risk Analysis (API) 
 
 **Goal:** To identify which geographic markets show signs of a *breaking point* in the hospital sector (rising costs alongside a shrinking workforce) that may indicate future facility closures or service reductions?
 
@@ -51,7 +57,7 @@ This is a repository to showcase skills, share projects and track my progress in
 - Facilitated [Insights Report with actionable recommendations](https://github.com/himanshuds2025/Data-Analyst-Project/blob/main/.%5BAPI%5D%20Hospital%20Wages%20%26%20Employment%20Trend%20Analysis%20%5B2020-2025%5D/Insight_Report/Insights%20Report.pdf) for the concerned authorities.
 - Prepared an [Executive Dashboard](https://public.tableau.com/app/profile/himanshu.singh3621/viz/Book1_17837645877920/Dashboard1?publish=yes).
 
-### 3) Iowa Corn Margin Stress Analysis (API) 
+### 4) Iowa Corn Margin Stress Analysis (API) 
 
  **Goal:** To identify which Iowa counties are under the most financial pressure by combining live USDA yield data with cost of production estimates.
 
