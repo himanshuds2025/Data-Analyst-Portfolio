@@ -7,7 +7,7 @@ I build data-driven analyses that connect business problems to measurable findin
 I work across the analytics process, from data extraction and transformation to statistical analysis, visualization, and business recommendations. My toolkit includes SQL, Python, PostgreSQL, BigQuery, dbt, Pandas, PowerBI and Tableau.
 
 
-My Resume in [pdf](https://github.com/himanshuds2025/Data-Analyst-Portfolio/blob/main/Resume/Updated%20Resume.pdf).
+My Resume in [pdf](https://github.com/himanshuds2025/Data-Analyst-Portfolio/blob/main/Resume/UpdatedResume.pdf).
 
 This is a repository to showcase skills, share projects and track my progress in Data Analytics / Data Science related topics.
 
